@@ -74,9 +74,9 @@
     "private_well_population": 1435510,
     "state_well_share_pct": 4,
     "usgs_arsenic_risk_population": 115817,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 136,
     "official_source_url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/private-domestic-well-testing.html",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/california"
   },
   {
@@ -218,9 +218,9 @@
     "private_well_population": 1151113,
     "state_well_share_pct": 9,
     "usgs_arsenic_risk_population": 67710,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 24,
     "official_source_url": "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/private-well-testing.html",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/illinois"
   },
   {
@@ -522,9 +522,9 @@
     "private_well_population": 2499435,
     "state_well_share_pct": 13,
     "usgs_arsenic_risk_population": 66265,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 47,
     "official_source_url": "https://www.health.ny.gov/environmental/water/drinking/privatewellspilot/",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/new-york"
   },
   {
@@ -618,9 +618,9 @@
     "private_well_population": 3470761,
     "state_well_share_pct": 27,
     "usgs_arsenic_risk_population": 80730,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 16,
     "official_source_url": "https://www.pa.gov/agencies/health/programs/environmental-health/well-water.html",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/pennsylvania"
   },
   {
