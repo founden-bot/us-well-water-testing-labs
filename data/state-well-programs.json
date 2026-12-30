@@ -10,9 +10,9 @@
     "private_well_population": 539394,
     "state_well_share_pct": 11,
     "usgs_arsenic_risk_population": 2590,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 12,
     "official_source_url": "https://www.alabamapublichealth.gov/environmental/well-water.html",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/alabama"
   },
   {
@@ -42,9 +42,9 @@
     "private_well_population": 218170,
     "state_well_share_pct": 3,
     "usgs_arsenic_risk_population": 16978,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 10,
     "official_source_url": "https://extension.arizona.edu/topics/wells-septic-systems",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/arizona"
   },
   {
@@ -170,9 +170,9 @@
     "private_well_population": 1514397,
     "state_well_share_pct": 15,
     "usgs_arsenic_risk_population": 34975,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 40,
     "official_source_url": "https://extension.uga.edu/county-offices/heard/agriculture-and-natural-resources/testing-services/water-test.html",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/georgia"
   },
   {
@@ -186,9 +186,9 @@
     "private_well_population": 56296,
     "state_well_share_pct": 4,
     "usgs_arsenic_risk_population": null,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 15,
     "official_source_url": "https://health.hawaii.gov/sdwb/files/2024/10/PrivateWaterWells_rev2024-10-21.pdf",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/hawaii"
   },
   {
@@ -266,9 +266,9 @@
     "private_well_population": 149282,
     "state_well_share_pct": 5,
     "usgs_arsenic_risk_population": 6166,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 27,
     "official_source_url": "https://bookstore.ksre.ksu.edu/pubs/MF3655.pdf",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/kansas"
   },
   {
@@ -426,9 +426,9 @@
     "private_well_population": 304630,
     "state_well_share_pct": 29,
     "usgs_arsenic_risk_population": 23270,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 12,
     "official_source_url": "https://waterquality.montana.edu/well-ed/testing/",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/montana"
   },
   {
@@ -474,9 +474,9 @@
     "private_well_population": 497180,
     "state_well_share_pct": 37,
     "usgs_arsenic_risk_population": 60962,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 41,
     "official_source_url": "https://salemnh.gov/341/Private-Wells",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/new-hampshire"
   },
   {
@@ -490,9 +490,9 @@
     "private_well_population": 966024,
     "state_well_share_pct": 11,
     "usgs_arsenic_risk_population": 40563,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 46,
     "official_source_url": "https://nj.gov/health/ceohs/documents/pw_faq.pdf",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/new-jersey"
   },
   {
@@ -586,9 +586,9 @@
     "private_well_population": 356860,
     "state_well_share_pct": 9,
     "usgs_arsenic_risk_population": 4340,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 14,
     "official_source_url": "https://oklahoma.gov/content/dam/ok/en/deq/documents/executive-offices/fact-sheets/Private%20Well%20Analysis.pdf",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/oklahoma"
   },
   {
@@ -602,9 +602,9 @@
     "private_well_population": 631538,
     "state_well_share_pct": 16,
     "usgs_arsenic_risk_population": 26055,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 22,
     "official_source_url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/DRINKINGWATER/SOURCEWATER/DOMESTICWELLSAFETY/Pages/LUBGWMA-Domestic-Well-Project.aspx",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/oregon"
   },
   {
@@ -714,9 +714,9 @@
     "private_well_population": 61378,
     "state_well_share_pct": 2,
     "usgs_arsenic_risk_population": 2132,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 23,
     "official_source_url": "https://uphl.utah.gov/environmental-chemistry-program/env_chem_privatewells/",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/utah"
   },
   {
