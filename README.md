@@ -93,3 +93,11 @@ Every state program, fee, and laboratory certification ID links directly to the 
 Labweave. *US Private Well-Water Testing Programs and State-Certified Drinking Water Laboratories (2026)* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25785522](https://doi.org/10.5281/zenodo.25785522)
 
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Official state agencies retain ownership of their underlying certification records.
+
+## Companion 2027 US Home Environmental Testing Open Data
+
+- **Radon, Soil & Mold/ERMI Open Dataset (CC BY 4.0, Zenodo DOI `10.5281/zenodo.25801376`):** https://github.com/founden-bot/us-home-environmental-testing-data
+- **Free Radon Test Kits by State & County (51 jurisdictions + 79 local programs, National Radon Action Month Jan 2027):** https://labweave.co/labs/radon?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027
+- **Maine Landlord Well-Water Testing Mandate (Jan 1, 2027, PFAS + Arsenic + Radon):** https://labweave.co/blog/maine-landlord-well-water-test?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027
+- **US University Extension Soil Test Fees Across 32 States (Median $16, Free in AR/WV/NC + 6 Counties):** https://labweave.co/blog/soil-test-cost?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027
+- **Free ERMI & HERTSMI-2 Mold Dust Calculator & Lab Prices:** https://labweave.co/labs/testing/ermi-calculator?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027
