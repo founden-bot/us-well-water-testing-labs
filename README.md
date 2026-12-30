@@ -1,6 +1,6 @@
 # US Private Well-Water Testing Programs & State-Certified Laboratories (2026)
 
-Structured open data covering private well-water testing programs across all **50 US states and Washington, DC** (~42 million residents on private wells), paired with **846 officially verified state-certified residential drinking water laboratories** across **27 states** (~28.8 million private-well residents).
+Structured open data covering private well-water testing programs across all **50 US states and Washington, DC** (~42 million residents on private wells), paired with **909 officially verified state-certified residential drinking water laboratories** across **27 states** (~28.8 million private-well residents).
 
 Every state program, fee, and laboratory certification ID links directly to the official state agency, public health laboratory, or university extension source verified on **2026-12-30**.
 
@@ -9,9 +9,9 @@ Every state program, fee, and laboratory certification ID links directly to the 
 | File | What it holds |
 |---|---|
 | [`data/state-well-programs.csv`](data/state-well-programs.csv) / [`json`](data/state-well-programs.json) | All 51 US jurisdictions: free/subsidized/state-lab offer status (4 free statewide, 9 free for eligible areas/households, 22 paid state/university lab), cheapest published state lab fee, eligibility, USGS county private-well population, USGS arsenic risk estimate, and official source URL |
-| [`data/certified-well-labs.csv`](data/certified-well-labs.csv) / [`json`](data/certified-well-labs.json) | 846 state-certified residential drinking water laboratories across 27 states: official state certification ID, lab name, city, certified test groups (bacteria, chemistry, lead-arsenic, PFAS, radiochemistry), delivery options, and verified package prices where published |
+| [`data/certified-well-labs.csv`](data/certified-well-labs.csv) / [`json`](data/certified-well-labs.json) | 909 state-certified residential drinking water laboratories across 27 states: official state certification ID, lab name, city, certified test groups (bacteria, chemistry, lead-arsenic, PFAS, radiochemistry), delivery options, and verified package prices where published |
 
-## States with verified certified laboratory registers (846 labs)
+## States with verified certified laboratory registers (909 labs)
 
 | State | Certified labs | Residents on private wells | Official register | Interactive filter |
 |---|---:|---:|---|---|
@@ -24,7 +24,7 @@ Every state program, fee, and laboratory certification ID links directly to the 
 | Illinois | 24 | 1,151,113 | [Illinois Department of Public Health Certified Water Microbiology Laboratories (2026)](https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/labs/documents/water-labs-list-2026.pdf) (2026-01-01) | [Search Illinois labs](https://labweave.co/labs/well-water/illinois) |
 | Kansas | 27 | 149,282 | [Kansas Department of Health and Environment via TNI LAMS (Active Commercial Drinking Water Labs)](https://lams.nelac-institute.org/Search) (2026-12-30) | [Search Kansas labs](https://labweave.co/labs/well-water/kansas) |
 | Maine | 12 | 660,497 | [Maine CDC In-State Commercial Drinking Water Labs list and accredited registry](https://www.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/CommercialListMaineLabs.pdf) (2026-05-16) | [Search Maine labs](https://labweave.co/labs/well-water/maine) |
-| Maryland | 8 | 1,423,948 | [Maryland Department of the Environment (MDE) Laboratory Certification Program](https://mde.maryland.gov/programs/water/water_supply/pages/wsp-labcert.aspx) (2026-12-30) | [Search Maryland labs](https://labweave.co/labs/well-water/maryland) |
+| Maryland | 71 | 1,423,948 | [Maryland Department of the Environment (MDE-LCP) Certified Drinking Water Laboratories](https://mde.maryland.gov/programs/water/water_supply/Documents/Maryland-Certified-DW-Labs.pdf) (2026-10-01) | [Search Maryland labs](https://labweave.co/labs/well-water/maryland) |
 | Massachusetts | 22 | 615,948 | [Massachusetts Department of Environmental Protection list for homeowners](https://www.mass.gov/doc/massdep-certified-laboratories-offering-analytical-services-for-private-well-owners-and-residential-customers/download) (2025-12-18) | [Search Massachusetts labs](https://labweave.co/labs/well-water/massachusetts) |
 | Michigan | 44 | 2,597,314 | [Michigan EGLE Certified Drinking Water Laboratories rosters](https://www.michigan.gov/egle/about/organization/remediation-and-redevelopment/laboratory/certifications) (2026-03-11) | [Search Michigan labs](https://labweave.co/labs/well-water/michigan) |
 | Minnesota | 25 | 1,176,917 | [Minnesota Department of Health Accredited Labs Accepting Drinking Water Samples from Private Well Users (October 2026)](https://www.health.state.mn.us/communities/environment/water/docs/wells/waterquality/labmap.pdf) (2026-10-01) | [Search Minnesota labs](https://labweave.co/labs/well-water/minnesota) |
