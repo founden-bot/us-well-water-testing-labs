@@ -378,9 +378,9 @@
     "private_well_population": 1176917,
     "state_well_share_pct": 21,
     "usgs_arsenic_risk_population": 80354,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 25,
     "official_source_url": "https://www.health.mn.gov/communities/environment/water/wells/waterquality/nitratesemn.html",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/minnesota"
   },
   {
@@ -698,9 +698,9 @@
     "private_well_population": 1315073,
     "state_well_share_pct": 5,
     "usgs_arsenic_risk_population": 95453,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 80,
     "official_source_url": "https://agrilifetoday.tamu.edu/event-advance/water-well-screenings-set-for-march-23-24-in-callahan-shackelford-counties/",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/texas"
   },
   {
@@ -730,9 +730,9 @@
     "private_well_population": 243796,
     "state_well_share_pct": 39,
     "usgs_arsenic_risk_population": 9716,
-    "certified_labs_in_register": 0,
+    "certified_labs_in_register": 24,
     "official_source_url": "https://healthvermont.gov/environment/drinking-water/residential-drinking-water-testing",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-30",
     "labweave_url": "https://labweave.co/labs/well-water/vermont"
   },
   {
