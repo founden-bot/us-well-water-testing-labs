@@ -6,9 +6,20 @@ Every state program, fee, and laboratory certification ID links directly to the 
 
 **Interactive lookup and state pages:** [https://labweave.co/labs/well-water](https://labweave.co/labs/well-water)
 
+**Seasonal & compliance testing planner (winter repair, spring thaw, nitrate, PFAS, home sale, flood):** [https://labweave.co/labs/well-water/testing-plan](https://labweave.co/labs/well-water/testing-plan)
+
+## Seasonal & Compliance Quick Reference (EPA / CDC / State Guidance)
+
+- **Routine yearly check:** Total coliform bacteria, nitrate (as nitrogen), pH, and total dissolved solids (EPA private well guidance). US lab packages in this comparison run **$70 to $190** depending on analytes.
+- **Winter repair (frozen pump/pipes):** Arrange total coliform and *E. coli* testing promptly after repairs rather than waiting for spring.
+- **Spring thaw runoff:** Snowmelt can carry surface contamination into damaged or shallow wells; confirm bacteria sample delivery deadlines with a state-certified lab before collecting.
+- **Nitrate unit check:** The EPA public drinking-water reference is **10 mg/L nitrate as nitrogen (NO3-N)** (equivalent to ~45 mg/L measured as total nitrate). Always verify the lab reporting unit before comparing.
+- **PFAS testing (EPA 533 / 537.1):** Check state investigation areas for free sampling first (e.g., Michigan Care for MiWell / MDHHS). For paid testing, confirm state certification, method (EPA 533 or 537.1), compound list, and reporting limits relative to the **4 ng/L** PFOA/PFOS federal public standard.
+- **Home sale & flooded wells:** Confirm written lender/health-department sampler requirements before buying a kit; for flooded wells, use bottled water and follow CDC/health-department inspection and disinfection guidance.
+
 | File | What it holds |
 |---|---|
-| [`data/state-well-programs.csv`](data/state-well-programs.csv) / [`json`](data/state-well-programs.json) | All 51 US jurisdictions: free/subsidized/state-lab offer status (4 free statewide, 9 free for eligible areas/households, 22 paid state/university lab), cheapest published state lab fee, eligibility, USGS county private-well population, USGS arsenic risk estimate, and official source URL |
+| [`data/state-well-programs.csv`](data/state-well-programs.csv) / [`json`](data/state-well-programs.json) | All 51 US jurisdictions: free/subsidized/state-lab offer status (4 free statewide, 10 free for eligible areas/households, 22 paid state/university lab), cheapest published state lab fee, eligibility, USGS county private-well population, USGS arsenic risk estimate, and official source URL |
 | [`data/certified-well-labs.csv`](data/certified-well-labs.csv) / [`json`](data/certified-well-labs.json) | 1475 state-certified residential drinking water laboratories across 49 states: official state certification ID, lab name, city, certified test groups (bacteria, chemistry, lead-arsenic, PFAS, radiochemistry), delivery options, and verified package prices where published |
 
 ## States with verified certified laboratory registers (1475 labs)
