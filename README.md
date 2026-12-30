@@ -1,30 +1,29 @@
-# US Private Well-Water Testing Programs & State-Certified Laboratories (2026)
+# US private well testing programs, lab listings and household fees
 
-Structured open data covering private well-water testing programs across all **50 US states and Washington, DC** (~42 million residents on private wells), paired with **1475 officially verified state-certified residential drinking water laboratories** across **49 states** (~42.3 million private-well residents).
+All **50 states and Washington, DC** have a program record. The lab directory contains **1475 entries across 49 states**. A laboratory may appear in several directories. 40 entries have a source for household service, and 29 have at least one documented sample return method.
 
-Every state program, fee, and laboratory certification ID links directly to the official state agency, public health laboratory, or university extension source verified on **2026-12-30**.
+[Look up your state](https://labweave.co/labs/well-water) · [Choose tests by season and purpose](https://labweave.co/labs/well-water/testing-plan)
 
-**Interactive lookup and state pages:** [https://labweave.co/labs/well-water](https://labweave.co/labs/well-water)
+## Comparing fees for one well
 
-**Seasonal & compliance testing planner (winter repair, spring thaw, nitrate, PFAS, home sale, flood):** [https://labweave.co/labs/well-water/testing-plan](https://labweave.co/labs/well-water/testing-plan)
+[CSV](data/household-fees.csv) · [JSON](data/household-fees.json)
 
-## Seasonal & Compliance Quick Reference (EPA / CDC / State Guidance)
+Compare 13 published options in 5 states. The first fee covers at least coliform bacteria and nitrate. The second covers those tests plus nitrite. Each is the full posted fee or sum of individual charges, so do not add the two columns. An empty price means the scope could not be verified. Some packages include additional tests. The county appointment includes collection and is available only in the named county. Its lab ID is blank because it is a service outside the directory. Confirm eligibility, current fees, shipping, collection and deadlines. For a sale, check who must collect the sample.
 
-- **Routine yearly check:** Total coliform bacteria, nitrate (as nitrogen), pH, and total dissolved solids (EPA private well guidance). US lab packages in this comparison run **$70 to $190** depending on analytes.
-- **Winter repair (frozen pump/pipes):** Arrange total coliform and *E. coli* testing promptly after repairs rather than waiting for spring.
-- **Spring thaw runoff:** Snowmelt can carry surface contamination into damaged or shallow wells; confirm bacteria sample delivery deadlines with a state-certified lab before collecting.
-- **Nitrate unit check:** The EPA public drinking-water reference is **10 mg/L nitrate as nitrogen (NO3-N)** (equivalent to ~45 mg/L measured as total nitrate). Always verify the lab reporting unit before comparing.
-- **PFAS testing (EPA 533 / 537.1):** Check state investigation areas for free sampling first (e.g., Michigan Care for MiWell / MDHHS). For paid testing, confirm state certification, method (EPA 533 or 537.1), compound list, and reporting limits relative to the **4 ng/L** PFOA/PFOS federal public standard.
-- **Home sale & flooded wells:** Confirm written lender/health-department sampler requirements before buying a kit; for flooded wells, use bottled water and follow CDC/health-department inspection and disinfection guidance.
+## Programs and directories
 
 | File | What it holds |
 |---|---|
-| [`data/state-well-programs.csv`](data/state-well-programs.csv) / [`json`](data/state-well-programs.json) | All 51 US jurisdictions: free/subsidized/state-lab offer status (4 free statewide, 10 free for eligible areas/households, 22 paid state/university lab), cheapest published state lab fee, eligibility, USGS county private-well population, USGS arsenic risk estimate, and official source URL |
-| [`data/certified-well-labs.csv`](data/certified-well-labs.csv) / [`json`](data/certified-well-labs.json) | 1475 state-certified residential drinking water laboratories across 49 states: official state certification ID, lab name, city, certified test groups (bacteria, chemistry, lead-arsenic, PFAS, radiochemistry), delivery options, and verified package prices where published |
+| State programs [CSV](data/state-well-programs.csv) · [JSON](data/state-well-programs.json) | 4 statewide free offers, 10 targeted free offers, 21 paid state or university options, and states referring households to private labs. The lowest single test price can cover fewer tests than a package. |
+| Lab listings [CSV](data/certified-well-labs.csv) · [JSON](data/certified-well-labs.json) | Lab name, city, service categories, directory source and date, plus separately sourced household access, fees and return options where available. |
 
-## States with verified certified laboratory registers (1475 labs)
+**Correction to earlier releases.** Treat each pair of `state_code` and `lab_id` as a directory key. Some IDs are local references. Check official certification by lab name, location and specific test. The existing field `certified_labs_in_register` counts listings, including out-of-state entries. Household service, package availability and sample return must be confirmed separately. Blank cells, nulls and `unconfirmed` mean we lack evidence. They do not establish that a lab refuses service. Older versions populated delivery methods without this distinction.
 
-| State | Certified labs | Residents on private wells | Official register | Interactive filter |
+Delivery codes describe facility options. Check the rules for the test you order. The codes are `drop` for drop-off, `mail` for overnight mail, `ship` for shipping without a confirmed service level and `courier` for courier service. A price may require an earlier return than a general lab policy allows.
+
+## Lab directories by state
+
+| State | Listings | Residents on private wells | Directory source | Interactive filter |
 |---|---:|---:|---|---|
 | Alabama | 12 | 539,394 | [Alabama Cooperative Extension System Private Well Program Certified Drinking Water Lab List (ADEM)](https://www.aces.edu/blog/topics/private-well-program/where-to-get-your-well-water-tested/) (2026-12-30) | [Search Alabama labs](https://labweave.co/labs/well-water/alabama) |
 | Alaska | 22 | 188,794 | [Alaska Department of Environmental Conservation (ADEC) Certified Drinking Water Laboratories](https://dec.alaska.gov/eh/lab/) (2026-03-14) | [Search Alaska labs](https://labweave.co/labs/well-water/alaska) |
@@ -78,26 +77,29 @@ Every state program, fee, and laboratory certification ID links directly to the 
 
 ## Sources and methodology
 
-- **State testing programs and fees:** Read directly from state departments of health, environmental protection agencies, and land-grant university extension laboratories (last verified 2026-12-30).
-- **Certified drinking water laboratories:** Extracted directly from each state agency's published 2025/2026 PDF/XLSX/HTML drinking water certification register, California ELAP and South Carolina DES CELMapp ArcGIS FeatureServers, Oregon ORELAP API, Colorado CDPHE Looker Studio roster, EPA Region 1 & Region 8 workbooks, or official TNI LAMS NELAP rosters across 49 US states (99.66% of US private-well residents; Arkansas ADH does not publish an online public register per US EPA 40 CFR 142.10(b)(3)(i), and DC has zero private wells).
+- State departments, public health laboratories and university extension programs publish program information and laboratory directories. Each record links to its source. State program checks and directory reads have separate dates.
+- In 2015, the states with directories accounted for an estimated 42.3 million of the 42.4 million US residents using private wells. Lab access must be checked separately.
+- Household service comes from an explicit residential directory, a lab order page or published homeowner instructions. Directory entries alone do not establish that a lab takes samples from households.
 - **Private well population and arsenic estimates:** US Geological Survey (USGS) county domestic-well population counts (2015) and USGS domestic-well arsenic exposure estimates (2010).
-- **Annual testing baseline:** US EPA recommendation (coliform bacteria, nitrate, pH, and total dissolved solids annually).
+- [EPA yearly checks](https://www.epa.gov/privatewells/protect-your-homes-water) include pH and total dissolved solids in addition to coliform bacteria and nitrate. Request those separately if missing. The [testing planner](https://labweave.co/labs/well-water/testing-plan) covers repairs, spring thaw, flooding, PFAS, nitrate reporting units and home sales.
 
 ## What this dataset cannot replace
 
 - State testing programs and lab certifications change over time. Always verify current certification for your exact analytes (such as PFAS, arsenic, uranium, or radon) and confirm sample bottle requirements directly with the laboratory before collecting water.
 - Interpreting results and treatment options: [https://labweave.co/blog/well-water-test-results](https://labweave.co/blog/well-water-test-results).
 
+## Related resources
+
+- [Home environmental testing data](https://github.com/founden-bot/us-home-environmental-testing-data) for private well programs, radon, soil and mold
+- [Radon test kits by state and county](https://labweave.co/labs/radon?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027)
+- [Maine landlord well testing](https://labweave.co/blog/maine-landlord-well-water-test?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027)
+- [Extension soil test fees](https://labweave.co/blog/soil-test-cost?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027)
+- [Mold test calculator and prices](https://labweave.co/labs/testing/ermi-calculator?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027)
+
 ## Cite and license
+
+Use the GitHub commit for this edition. Historical archive versions can differ from these files.
 
 Labweave. *US Private Well-Water Testing Programs and State-Certified Drinking Water Laboratories (2026)* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25785522](https://doi.org/10.5281/zenodo.25785522)
 
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Official state agencies retain ownership of their underlying certification records.
-
-## Companion 2027 US Home Environmental Testing Open Data
-
-- **Radon, Soil & Mold/ERMI Open Dataset (CC BY 4.0, Zenodo DOI `10.5281/zenodo.25801376`):** https://github.com/founden-bot/us-home-environmental-testing-data
-- **Free Radon Test Kits by State & County (51 jurisdictions + 79 local programs, National Radon Action Month Jan 2027):** https://labweave.co/labs/radon?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027
-- **Maine Landlord Well-Water Testing Mandate (Jan 1, 2027, PFAS + Arsenic + Radon):** https://labweave.co/blog/maine-landlord-well-water-test?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027
-- **US University Extension Soil Test Fees Across 32 States (Median $16, Free in AR/WV/NC + 6 Counties):** https://labweave.co/blog/soil-test-cost?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027
-- **Free ERMI & HERTSMI-2 Mold Dust Calculator & Lab Prices:** https://labweave.co/labs/testing/ermi-calculator?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027
